@@ -1,0 +1,21 @@
+# Sito di partenza: si scarica a parte (vedi README)
+/bakerydemo/
+
+# Node / Astro
+node_modules/
+dist/
+.astro/
+
+# Playwright e report del confronto
+test-results/
+playwright-report/
+
+# Ambiente locale
+.env
+.env.*
+.python-version
+.DS_Store
+
+# Note personali, non pubbliche
+/piano.md
+/diario.md
